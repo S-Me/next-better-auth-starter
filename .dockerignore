@@ -1,0 +1,29 @@
+# dependencies & build output
+node_modules
+.next
+out
+
+# git
+.git
+.gitignore
+
+# env / secrets — never bake into the image
+.env
+.env.*
+!.env.example
+
+# docker files themselves
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# misc
+tsconfig.tsbuildinfo
+npm-debug.log*
+yarn-error.log*
+*.md
+
+# sandbox artifacts (harmless if absent in your repo)
+skills
+download
+upload
