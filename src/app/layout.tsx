@@ -9,8 +9,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Zexa Better Auth",
-  description: "A Next.js boilerplate for building web applications",
+  title: "Next Better Auth Starter",
+  description: "Next.js starter with Better Auth, RBAC, Drizzle ORM, and PostgreSQL",
 };
 
 export default function RootLayout({

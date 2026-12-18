@@ -7,7 +7,7 @@ import {
 } from "@/shared/ui/card";
 import { Badge } from "@/shared/ui/badge";
 import { Button } from "@/shared/ui/button";
-import { Shield, Users, Mail, Settings, Code } from "lucide-react";
+import { Shield, User, Settings, Code, BookOpen } from "lucide-react";
 import Link from "next/link";
 
 /**
@@ -37,7 +37,7 @@ export function DashboardOverview() {
             Quick Actions
           </CardTitle>
           <CardDescription>
-            Get started with common tasks and explore the template features
+            Explore the starter and manage your account
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -47,9 +47,9 @@ export function DashboardOverview() {
               className="h-auto p-4 flex-col gap-2"
               asChild
             >
-              <Link href="/register">
-                <Users className="h-5 w-5" />
-                <span>Create Account</span>
+              <Link href="/dashboard/settings">
+                <User className="h-5 w-5" />
+                <span>Account Settings</span>
               </Link>
             </Button>
             <Button
@@ -68,8 +68,9 @@ export function DashboardOverview() {
               asChild
             >
               <Link
-                href="https://github.com/zexahq/better-auth-starter"
+                href="https://github.com/S-Me/next-better-auth-starter"
                 target="_blank"
+                rel="noopener noreferrer"
               >
                 <Code className="h-5 w-5" />
                 <span>View Source</span>
@@ -81,10 +82,11 @@ export function DashboardOverview() {
               asChild
             >
               <Link
-                href="https://github.com/zexahq/better-auth-starter"
+                href="https://github.com/S-Me/next-better-auth-starter#readme"
                 target="_blank"
+                rel="noopener noreferrer"
               >
-                <Mail className="h-5 w-5" />
+                <BookOpen className="h-5 w-5" />
                 <span>Documentation</span>
               </Link>
             </Button>

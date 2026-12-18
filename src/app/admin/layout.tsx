@@ -21,13 +21,12 @@ export default async function AdminLayout({
 
   return (
     <DashboardShell
-      rootHref="/admin"
-      rootLabel="Admin Panel"
-      rootSubtitle="v1.0.0"
-      navItems={ADMIN_NAV}
-      settingsHref="/admin/settings"
-    >
-      {children}
-    </DashboardShell>
+  rootHref="/admin"
+  rootLabel="Admin"
+  navItems={[{ href: "/admin/users", label: "Users", icon: "User" }]}
+  settingsHref="/dashboard/settings"
+>
+  {children}
+</DashboardShell>
   );
 }
